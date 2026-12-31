@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-31",
- "count": 30,
+ "count": 40,
  "note": "内部核验骨架，未对外发布；额度以官方来源当日为准",
  "providers": [
   {
@@ -300,6 +300,106 @@
    "limits": "额度池共享：1credit=1000变换或1GB存储或1GB图片带宽",
    "source_url": "https://cloudinary.com/pricing",
    "probe_url": "https://cloudinary.com/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Tavily",
+   "category": "AI API",
+   "quota": "Researcher免费1,000 API credits/月",
+   "limits": "基础搜索1 credit/次、高级2/次；Research请求4-250 credits/次",
+   "source_url": "https://docs.tavily.com/documentation/api-credits",
+   "probe_url": "https://docs.tavily.com/documentation/api-credits",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Voyage AI",
+   "category": "AI API",
+   "quota": "voyage-4系列等现行模型每账号前2亿tokens免费，finance/law前5,000万",
+   "limits": "一次性额度非每月重置；旧模型与Batch API无免费tokens",
+   "source_url": "https://docs.voyageai.com/docs/pricing",
+   "probe_url": "https://docs.voyageai.com/docs/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Firecrawl",
+   "category": "AI API",
+   "quota": "免费1,000 credits/月，约1,000页基础抓取",
+   "limits": "2并发浏览器；scrape/map/search限10请求/分钟；未用不结转；耗尽返回402",
+   "source_url": "https://docs.firecrawl.dev/billing",
+   "probe_url": "https://docs.firecrawl.dev/billing",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Oracle Cloud Always Free",
+   "category": "开发托管",
+   "quota": "Ampere A1每月前1,500 OCPU-hours+9,000 GB-hours（等效2 OCPU/12GB），另2台AMD Micro、200GB块存储",
+   "limits": "仅home region；闲置实例可能被回收（7天CPU/网络95分位<20%等）；容量不足需重试",
+   "source_url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+   "probe_url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Firebase Spark",
+   "category": "开发托管",
+   "quota": "Firestore 1GiB、50K读/20K写/20K删/天、10GiB egress/月；Hosting 10GB+360MB/天；Auth 50K MAU",
+   "limits": "Cloud Functions/Cloud Storage/Phone Auth在Spark不可用，需Blaze；日配额封顶",
+   "source_url": "https://firebase.google.com/pricing",
+   "probe_url": "https://firebase.google.com/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Appwrite Cloud Free",
+   "category": "开发托管",
+   "quota": "2项目共享：75K MAU、2GB存储、5GB带宽、500K读/250K写/月、750K函数执行/月",
+   "limits": "闲置1周暂停；每项目1库1桶2函数；无备份；超限冻结至下周期",
+   "source_url": "https://appwrite.io/pricing",
+   "probe_url": "https://appwrite.io/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Cloudflare R2",
+   "category": "数据工具",
+   "quota": "每月10 GB-month存储、1M Class A、10M Class B操作，egress免费",
+   "limits": "免费额度仅Standard存储，Infrequent Access无免费额度且有检索费/30天最短存储",
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "probe_url": "https://developers.cloudflare.com/r2/pricing/",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Qdrant Cloud Free",
+   "category": "数据工具",
+   "quota": "单节点0.5 vCPU/1GB RAM/4GB磁盘免费集群",
+   "limits": "无高可用；闲置1周暂停、4周后删除（暂停后3周内可恢复）；定位测试/原型",
+   "source_url": "https://qdrant.tech/cloud/",
+   "probe_url": "https://qdrant.tech/cloud/",
+   "verified_at": "2026-12-31",
+   "card_required": "需绑卡创建免费集群"
+  },
+  {
+   "name": "Brevo Free",
+   "category": "数据工具",
+   "quota": "300封邮件/天，含API/SMTP、webhooks、模板",
+   "limits": "日上限封顶；发送需账号获批（以官方说明为准）",
+   "source_url": "https://www.brevo.com/features/email-api/",
+   "probe_url": "https://www.brevo.com/features/email-api/",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "UptimeRobot Free",
+   "category": "数据工具",
+   "quota": "50个monitors、5分钟检查间隔、1个基础状态页",
+   "limits": "仅5个integrations；数据保留3个月；无notify/login seats",
+   "source_url": "https://uptimerobot.com/pricing/",
+   "probe_url": "https://uptimerobot.com/pricing/",
    "verified_at": "2026-12-31",
    "card_required": "否"
   }
