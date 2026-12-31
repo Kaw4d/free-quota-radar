@@ -1,0 +1,307 @@
+{
+ "generated_at": "2026-12-31",
+ "count": 30,
+ "note": "内部核验骨架，未对外发布；额度以官方来源当日为准",
+ "providers": [
+  {
+   "name": "Google Gemini API",
+   "category": "AI API",
+   "quota": "Free Tier部分Flash/Flash-Lite模型token免费",
+   "limits": "仅部分模型，旗舰不可用；免费层内容可用于改进产品；限额以AI Studio为准",
+   "source_url": "https://aistudio.google.com/docs/pricing?hl=fa",
+   "probe_url": "https://aistudio.google.com/docs/pricing?hl=fa",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Groq",
+   "category": "AI API",
+   "quota": "Free Plan主力模型各10请求/分钟、100/天、8K TPM、200K TPD",
+   "limits": "按组织计限额，触发429；2026-12已下调",
+   "source_url": "https://console.groq.com/docs/rate-limits",
+   "probe_url": "https://console.groq.com/docs/rate-limits",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Cohere",
+   "category": "AI API",
+   "quota": "Trial key 1,000次/月，Chat 20请求/分钟/模型",
+   "limits": "禁生产/商业用途",
+   "source_url": "https://docs.cohere.com/docs/rate-limits",
+   "probe_url": "https://docs.cohere.com/docs/rate-limits",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "OpenRouter",
+   "category": "AI API",
+   "quota": ":free模型20请求/分钟、50/天",
+   "limits": "累计购$10后1,000/天；免费名单轮换",
+   "source_url": "https://openrouter.ai/docs/faq.md",
+   "probe_url": "https://openrouter.ai/docs/faq.md",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Cloudflare Workers AI",
+   "category": "AI API",
+   "quota": "10,000 Neurons/天免费",
+   "limits": "超额需Paid；每日00:00 UTC重置",
+   "source_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "probe_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "NVIDIA NIM",
+   "category": "AI API",
+   "quota": "Developer Program免费原型访问+90天企业评估",
+   "limits": "仅原型/研究/测试，生产需许可",
+   "source_url": "https://docs.api.nvidia.com/nim/docs/product",
+   "probe_url": "https://docs.api.nvidia.com/nim/docs/product",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "智谱 GLM",
+   "category": "AI API",
+   "quota": "GLM-4.7-Flash等免费模型输入输出免费",
+   "limits": "限时免费，结束未明；有速率限制",
+   "source_url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+   "probe_url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "阿里云百炼 Model Studio",
+   "category": "AI API",
+   "quota": "列明模型各100万tokens",
+   "limits": "90天有效；按区域与模型分别适用",
+   "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+   "probe_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "SiliconFlow",
+   "category": "AI API",
+   "quota": "$1免费credits",
+   "limits": "一次性非每月重置；有效期未明",
+   "source_url": "https://www.siliconflow.com/pricing",
+   "probe_url": "https://www.siliconflow.com/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "腾讯混元",
+   "category": "AI API",
+   "quota": "首次开通100万tokens资源包，embedding另100万",
+   "limits": "1年有效；需实名；正迁移TokenHub",
+   "source_url": "https://main.qcloudimg.com/raw/document/product/pdf/1729_105924_cn.pdf",
+   "probe_url": "https://main.qcloudimg.com/raw/document/product/pdf/1729_105924_cn.pdf",
+   "verified_at": "2026-12-31",
+   "card_required": "未明（需实名）"
+  },
+  {
+   "name": "Vercel Hobby",
+   "category": "开发托管",
+   "quota": "100GB传输、1M函数调用、4 CPU-hrs/月",
+   "limits": "仅个人/非商用；超限等30天",
+   "source_url": "https://vercel.com/docs/plans/hobby",
+   "probe_url": "https://vercel.com/docs/plans/hobby",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Netlify Free",
+   "category": "开发托管",
+   "quota": "300 credits/月积分池",
+   "limits": "硬上限，耗尽全站暂停；部署15/次、带宽20/GB",
+   "source_url": "https://www.netlify.com/pricing/",
+   "probe_url": "https://www.netlify.com/pricing/",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Cloudflare Pages/Workers",
+   "category": "开发托管",
+   "quota": "静态不限量；Workers 100K请求/天；Pages 500 builds/月",
+   "limits": "动态10ms CPU/次；Functions计入Workers配额",
+   "source_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+   "probe_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Supabase Free",
+   "category": "开发托管",
+   "quota": "2项目、500MB库、50K MAU、5GB egress",
+   "limits": "闲置1周暂停；无自动备份",
+   "source_url": "https://supabase.com/pricing",
+   "probe_url": "https://supabase.com/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Neon Free",
+   "category": "开发托管",
+   "quota": "100项目，每项目100 CU-hours/月+1GB",
+   "limits": "超限compute暂停至下期；闲置5分钟scale to zero",
+   "source_url": "https://neon.com/pricing",
+   "probe_url": "https://neon.com/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Turso Free",
+   "category": "开发托管",
+   "quota": "100库、5GB、500M读行/10M写行/月",
+   "limits": "任一指标超限全库阻断",
+   "source_url": "https://turso.tech/pricing",
+   "probe_url": "https://turso.tech/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Upstash Redis Free",
+   "category": "开发托管",
+   "quota": "1库、250MB、500K commands/月、10GB带宽",
+   "limits": "绑卡即升级PAYG",
+   "source_url": "https://upstash.com/pricing/redis",
+   "probe_url": "https://upstash.com/pricing/redis",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Render Free",
+   "category": "开发托管",
+   "quota": "750 instance hours/月",
+   "limits": "15分钟spin down；Free Postgres 30天过期；勿用于生产",
+   "source_url": "https://render.com/docs/free",
+   "probe_url": "https://render.com/docs/free",
+   "verified_at": "2026-12-31",
+   "card_required": "否*"
+  },
+  {
+   "name": "Deno Deploy Free",
+   "category": "开发托管",
+   "quota": "1M请求/月、20GiB egress、10hr Active CPU",
+   "limits": "完整额度需绑卡验证，未绑卡受限",
+   "source_url": "https://deno.com/deploy/pricing",
+   "probe_url": "https://deno.com/deploy/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "需绑卡解锁完整额度"
+  },
+  {
+   "name": "GitHub Actions",
+   "category": "开发托管",
+   "quota": "公共仓标准runner免费不限量；私有仓$12/月included compute",
+   "limits": "larger runners收费；超额阻断/计费",
+   "source_url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+   "probe_url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+   "verified_at": "2026-12-31",
+   "card_required": "否*"
+  },
+  {
+   "name": "MongoDB Atlas Free M0",
+   "category": "数据工具",
+   "quota": "512MB存储，共享RAM/vCPU",
+   "limits": "学习探索定位；无备份服务",
+   "source_url": "https://www.mongodb.com/zh-cn/pricing?locale_fallback=it-it&msockid=11b2e839277c636411b3fe7b261e626f&utm_source=openai",
+   "probe_url": "https://www.mongodb.com/zh-cn/pricing?locale_fallback=it-it&msockid=11b2e839277c636411b3fe7b261e626f&utm_source=openai",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "TiDB Cloud Starter",
+   "category": "数据工具",
+   "quota": "前5个MySQL实例各5+5GiB、50M RUs/月",
+   "limits": "达配额拒新连接/限流；超5实例需加卡",
+   "source_url": "https://docs.tidb.io/tidbcloud/select-cluster-tier/",
+   "probe_url": "https://docs.tidb.io/tidbcloud/select-cluster-tier/",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Redis Cloud Free",
+   "category": "数据工具",
+   "quota": "30MB单数据库",
+   "limits": "30连接、5GB/月、100 ops/sec",
+   "source_url": "https://redis.io/docs/latest/operate/rc/subscriptions/view-essentials-subscription/essentials-plan-details/",
+   "probe_url": "https://redis.io/docs/latest/operate/rc/subscriptions/view-essentials-subscription/essentials-plan-details/",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Meilisearch 开源自托管",
+   "category": "数据工具",
+   "quota": "MIT开源引擎自托管免费",
+   "limits": "非云免费档；服务器成本自担；Cloud约$20/月起",
+   "source_url": "https://www.meilisearch.com/pricing",
+   "probe_url": "https://www.meilisearch.com/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Algolia Free",
+   "category": "数据工具",
+   "quota": "10K搜索/月、50K records、5K推荐、5K crawls",
+   "limits": "封顶，超出转付费",
+   "source_url": "https://www.algolia.com/pricing/free-plan",
+   "probe_url": "https://www.algolia.com/pricing/free-plan",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Sentry Developer",
+   "category": "数据工具",
+   "quota": "5,000 errors、5M spans、50 replays、5GB logs",
+   "limits": "1用户；超额不接受；无第三方集成",
+   "source_url": "https://sentry.io/pricing/",
+   "probe_url": "https://sentry.io/pricing/",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Grafana Cloud Free",
+   "category": "数据工具",
+   "quota": "$0全部服务带上限，14天保留",
+   "limits": "官方免费页未列具体数值，以定价页为准",
+   "source_url": "https://grafana.com/products/cloud/free-tier/?pg=grafana-vs-datadog&plcmt=txt-img-alternating",
+   "probe_url": "https://grafana.com/products/cloud/free-tier/?pg=grafana-vs-datadog&plcmt=txt-img-alternating",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "PostHog Free",
+   "category": "数据工具",
+   "quota": "1M events、5K replays、1M flag requests/月",
+   "limits": "1项目；1年保留；超额丢弃",
+   "source_url": "https://posthog.com/pricing",
+   "probe_url": "https://posthog.com/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  },
+  {
+   "name": "Resend Free",
+   "category": "数据工具",
+   "quota": "3,000封/月、3 domains",
+   "limits": "100封/天硬上限；无超额PAYG",
+   "source_url": "https://resend.com/pricing",
+   "probe_url": "https://resend.com/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "未明"
+  },
+  {
+   "name": "Cloudinary Free",
+   "category": "数据工具",
+   "quota": "25 credits/月、3 users",
+   "limits": "额度池共享：1credit=1000变换或1GB存储或1GB图片带宽",
+   "source_url": "https://cloudinary.com/pricing",
+   "probe_url": "https://cloudinary.com/pricing",
+   "verified_at": "2026-12-31",
+   "card_required": "否"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费额度雷达 · 内部骨架</title>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--text:#e8eaf0;--muted:#9aa3b2;--line:#262b36;--accent:#8ab4ff}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 system-ui,sans-serif;background:var(--bg);color:var(--text)}
+header{padding:20px;max-width:880px;margin:auto}h1{font-size:22px;margin:0 0 4px}.sub{color:var(--muted);font-size:13px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+input,select{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+main{max-width:880px;margin:auto;padding:0 20px 40px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:10px 14px}
+summary{cursor:pointer;font-weight:600}summary .cat{color:var(--accent);font-size:12px;margin-left:8px}
+.meta{color:var(--muted);font-size:13px;margin-top:6px}.meta b{color:var(--text)}
+a{color:var(--accent);word-break:break-all}
+</style></head><body>
+<header><h1>免费额度雷达</h1>
+<div class="sub">内部骨架 v0 · 只读核验 · 数据见 providers.json · 未对外发布</div>
+<div class="bar"><input id="q" type="search" placeholder="搜索名称/额度…" aria-label="搜索">
+<select id="cat" aria-label="分类"><option value="">全部分类</option></select>
+<span class="sub" id="count"></span></div></header>
+<main id="list"></main>
+<script>
+let DATA=[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const cat=document.getElementById('cat').value;
+  const rows=DATA.filter(p=>(!cat||p.category===cat)&&(!q||JSON.stringify(p).toLowerCase().includes(q)));
+  document.getElementById('count').textContent=rows.length+' / '+DATA.length+' 项';
+  document.getElementById('list').innerHTML=rows.map(p=>`
+   <details><summary>${esc(p.name)}<span class="cat">${esc(p.category)}</span></summary>
+   <div class="meta"><b>免费额度：</b>${esc(p.quota)}<br><b>限制：</b>${esc(p.limits)}<br>
+   <b>绑卡：</b>${esc(p.card_required||'未明')} · <b>核验：</b>${esc(p.verified_at)}<br>
+   <b>官方来源：</b><a href="${esc(p.source_url)}" rel="noopener noreferrer">${esc(p.source_url)}</a></div></details>`).join('')
+   ||'<p class="sub">无匹配项。</p>';
+}
+fetch('providers.json').then(r=>r.json()).then(d=>{
+  DATA=d.providers||d;
+  const cats=[...new Set(DATA.map(p=>p.category))];
+  document.getElementById('cat').innerHTML='<option value="">全部分类</option>'+cats.map(c=>`<option>${esc(c)}</option>`).join('');
+  render();
+}).catch(e=>{document.getElementById('list').innerHTML='<p class="sub">providers.json 读取失败（本地 file:// 打开时请用 python3 -m http.server）。</p>';});
+document.getElementById('q').addEventListener('input',render);
+document.getElementById('cat').addEventListener('change',render);
+</script></body></html>

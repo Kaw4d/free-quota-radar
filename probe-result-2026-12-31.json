@@ -1,0 +1,196 @@
+{
+ "total": 30,
+ "ok": 29,
+ "unreachable": [
+  {
+   "name": "Vercel Hobby",
+   "ok": false,
+   "status": null,
+   "error": "URLError",
+   "ms": 6006
+  }
+ ],
+ "results": [
+  {
+   "name": "Google Gemini API",
+   "ok": true,
+   "status": 200,
+   "ms": 699
+  },
+  {
+   "name": "Groq",
+   "ok": true,
+   "status": 200,
+   "ms": 704
+  },
+  {
+   "name": "Cohere",
+   "ok": true,
+   "status": 200,
+   "ms": 650
+  },
+  {
+   "name": "OpenRouter",
+   "ok": true,
+   "status": 200,
+   "ms": 590
+  },
+  {
+   "name": "Cloudflare Workers AI",
+   "ok": true,
+   "status": 200,
+   "ms": 567
+  },
+  {
+   "name": "NVIDIA NIM",
+   "ok": true,
+   "status": 200,
+   "ms": 535
+  },
+  {
+   "name": "智谱 GLM",
+   "ok": true,
+   "status": 200,
+   "ms": 1025
+  },
+  {
+   "name": "阿里云百炼 Model Studio",
+   "ok": true,
+   "status": 200,
+   "ms": 1704
+  },
+  {
+   "name": "SiliconFlow",
+   "ok": true,
+   "status": 200,
+   "ms": 721
+  },
+  {
+   "name": "腾讯混元",
+   "ok": true,
+   "status": 200,
+   "ms": 903
+  },
+  {
+   "name": "Vercel Hobby",
+   "ok": false,
+   "status": null,
+   "error": "URLError",
+   "ms": 6006
+  },
+  {
+   "name": "Netlify Free",
+   "ok": true,
+   "status": 200,
+   "ms": 521
+  },
+  {
+   "name": "Cloudflare Pages/Workers",
+   "ok": true,
+   "status": 200,
+   "ms": 683
+  },
+  {
+   "name": "Supabase Free",
+   "ok": true,
+   "status": 200,
+   "ms": 628
+  },
+  {
+   "name": "Neon Free",
+   "ok": true,
+   "status": 200,
+   "ms": 568
+  },
+  {
+   "name": "Turso Free",
+   "ok": true,
+   "status": 200,
+   "ms": 975
+  },
+  {
+   "name": "Upstash Redis Free",
+   "ok": true,
+   "status": 200,
+   "ms": 714
+  },
+  {
+   "name": "Render Free",
+   "ok": true,
+   "status": 200,
+   "ms": 1056
+  },
+  {
+   "name": "Deno Deploy Free",
+   "ok": true,
+   "status": 200,
+   "ms": 667
+  },
+  {
+   "name": "GitHub Actions",
+   "ok": true,
+   "status": 200,
+   "ms": 5725
+  },
+  {
+   "name": "MongoDB Atlas Free M0",
+   "ok": true,
+   "status": 200,
+   "ms": 2053
+  },
+  {
+   "name": "TiDB Cloud Starter",
+   "ok": true,
+   "status": 200,
+   "ms": 1086
+  },
+  {
+   "name": "Redis Cloud Free",
+   "ok": true,
+   "status": 200,
+   "ms": 838
+  },
+  {
+   "name": "Meilisearch 开源自托管",
+   "ok": true,
+   "status": 200,
+   "ms": 716
+  },
+  {
+   "name": "Algolia Free",
+   "ok": true,
+   "status": 200,
+   "ms": 823
+  },
+  {
+   "name": "Sentry Developer",
+   "ok": true,
+   "status": 200,
+   "ms": 740
+  },
+  {
+   "name": "Grafana Cloud Free",
+   "ok": true,
+   "status": 200,
+   "ms": 715
+  },
+  {
+   "name": "PostHog Free",
+   "ok": true,
+   "status": 200,
+   "ms": 758
+  },
+  {
+   "name": "Resend Free",
+   "ok": true,
+   "status": 200,
+   "ms": 1013
+  },
+  {
+   "name": "Cloudinary Free",
+   "ok": true,
+   "status": 200,
+   "ms": 596
+  }
+ ]
+}
